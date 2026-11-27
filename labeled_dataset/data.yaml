@@ -1,0 +1,6 @@
+path: C:\Users\Admin\Downloads\CV\Viet_bao\labeled_dataset
+train: train/images
+val: val/images
+test: test/images
+nc: 2
+names: ['with-helmet', 'without-helmet']

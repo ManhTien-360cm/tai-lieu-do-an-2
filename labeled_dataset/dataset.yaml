@@ -1,0 +1,13 @@
+# Helmet Detection Dataset
+path: C:\Users\Admin\Downloads\CV\Viet_bao\labeled_dataset/
+train: train/images
+val: val/images
+test: test/images
+
+# Classes
+names:
+  0: with_helmet
+  1: without_helmet
+
+# Number of classes
+nc: 2
